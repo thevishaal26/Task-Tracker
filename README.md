@@ -6,21 +6,21 @@
 
 ## 📱 Screenshots
 
-| Sign In | Home | New Task |
+| Sign In | Home | Add Task |
 |:---:|:---:|:---:|
-| <img width="250" src="https://github.com/user-attachments/assets/1b6ec5af-57fe-4e28-9412-6f5e54bd800c" /> | <img width="250" src="https://github.com/user-attachments/assets/a7d3173b-bc6a-4fff-84a8-d5534445babf" /> | <img width="250" src="https://github.com/user-attachments/assets/044ee959-3b60-413c-a41a-3043a68bbd9f" /> |
+| <img width="250" src="https://github.com/user-attachments/assets/ada3a69a-c1e6-4003-a610-269dcb427d0f" /> | <img width="250" src="https://github.com/user-attachments/assets/e89be3f7-8428-41f2-a468-73e3b4ba78f2" /> | <img width="250" src="https://github.com/user-attachments/assets/4feb309d-4666-48ab-99dd-0c8d5fb5cda5" /> |
 
-| Categories | Edit Task | Task Detail |
+| Category | Edit Task | Task Detail |
 |:---:|:---:|:---:|
-| <img width="250" src="https://github.com/user-attachments/assets/8e9a01f6-6068-4e27-8927-d3a6f73ba128" /> | <img width="250" src="https://github.com/user-attachments/assets/47645be0-ab18-4c04-ad93-3232d4e7ef85" /> | <img width="250" src="https://github.com/user-attachments/assets/0916b0f2-e3fb-459f-8f78-f8a2542f00cf" /> |
+| <img width="250" src="https://github.com/user-attachments/assets/bae48658-cbfc-4d5c-b476-a55a9e99e8bc" /> | <img width="250" src="https://github.com/user-attachments/assets/63989223-3dca-49fe-9804-671080072227" /> | <img width="250" src="https://github.com/user-attachments/assets/df544ef6-5a43-4e75-a1f9-5a86e7c97b46" /> |
 
 | Task Completed | Reminders | Profile |
 |:---:|:---:|:---:|
-| <img width="250" src="https://github.com/user-attachments/assets/adbac8f0-4912-4f48-b3bd-507b8aa89af6" /> | <img width="250" src="https://github.com/user-attachments/assets/28ce9949-e453-4bb7-9196-869d58db2bec" /> | <img width="250" src="https://github.com/user-attachments/assets/4d796357-aa4f-4c9e-8549-cce187f99ec6" /> |
+| <img width="250" src="https://github.com/user-attachments/assets/c741d4a9-8916-430b-ae18-439c6d68b703" /> | <img width="250" src="https://github.com/user-attachments/assets/61b2ecda-be5d-4d47-8a44-8655372c1931" /> | <img width="250" src="https://github.com/user-attachments/assets/d5faca90-b80c-46ef-b1a0-68aa2f4b71e5" /> |
 
 | Sign Up | Forgot Password |
 |:---:|:---:|
-| <img width="250" src="https://github.com/user-attachments/assets/162c2fa7-9ca0-4124-b7a6-e60ae10ec511" /> | <img width="250" src="https://github.com/user-attachments/assets/1d8c1b21-9a96-473a-a0b8-9dc250bc06f4" /> |
+| <img width="250" src="https://github.com/user-attachments/assets/2d1ddc20-c73d-40d8-bb5f-e1f59e279219" /> | <img width="250" src="https://github.com/user-attachments/assets/000bb25e-571e-4ca4-a5df-9bf610195da5" /> |
 
 ---
 
